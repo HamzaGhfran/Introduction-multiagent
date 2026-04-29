@@ -1,0 +1,62 @@
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- Candidate data (PII) ---
+# Don't commit real resumes/JDs. Drop samples in samples/ if needed.
+*.pdf
+*.docx
+*.doc
+resumes/
+candidate_data/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Build / dist ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Test / coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Logs / runtime ---
+*.log
+logs/
+
+# --- Streamlit ---
+.streamlit/cache/
+
+# --- uv / pip ---
+uv.lock
+pip-log.txt
+pip-delete-this-directory.txt
